@@ -1,0 +1,11 @@
+{
+  "version": "0.2.13",
+  "notes": "Tarkini 0.2.13",
+  "pub_date": "2026-12-05T17:45:55.849Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVHNndy9mUnhnYjltaExZZzJMTzJoQ3JReTk2bnZjWkxhaTlGcUhzMk1zeXpXektlalJaZlBDZVhrOHV2Y2dRdWxUQWpkcUdtamxPR05qNHhjQ0ZSeHczNFpob09Ra1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDkyNzQzCWZpbGU6VGFya2luaS13aW5kb3dzLXg2NC1zZXR1cC5leGUKSGxuQzBjbXFFQ1NFUmFJM2YxSEVYclVRMCtjNW9Ycis2cm96K2JvVVRyaUhTVDkydUlOTXJtTU83U05TZG5zU2ppSGpPQ1ZnNGhnSCtEb1JWeXV5QUE9PQo=",
+      "url": "https://github.com/tsorgs9692/tarkini-updates/releases/download/v0.2.13/Tarkini-windows-x64-setup.exe"
+    }
+  }
+}
